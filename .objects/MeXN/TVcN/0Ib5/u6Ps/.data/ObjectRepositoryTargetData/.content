@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Q8jO0TyPGkKDsikbVOb3cw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ejobs.ro/locuri-de-munca/bucuresti/mid-level/agent/sort-publish" CVScreenId="e04c4734-5102-4aa1-a08a-99260d851868" CvTextArea="83, 1213, 116, 28" CvTextArgument="Industrii" CvType="Text" DesignTimeRectangle="85, 1207, 114, 42" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Industrii' class='jobs-list-filters-desktop-expansion-panel__title' tag='SPAN' /&gt;" Guid="dbc78580-874a-4dc1-ab21-2967fab4cc9e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de Munca Noi Agent Mid-Level (2-5 ani) Bucuresti • 345 Joburi • Ianuarie 2026 - eJobs' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="dff414f5dc713a857dee09a60906eeb1.png" xmlns="">0EdZj_VA-K0eHPc_PTsU7eQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Hover</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

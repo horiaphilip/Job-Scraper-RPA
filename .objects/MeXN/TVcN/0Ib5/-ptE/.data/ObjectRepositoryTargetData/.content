@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8aV8UY-ZP0Od_7eMA59IHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ejobs.ro/locuri-de-munca/bucuresti/agent/sort-publish" CVScreenId="c6a1a915-49f2-4153-8b1d-a6140349e983" CvElementArea="80, 1067, 57, 53" CvTextArea="149, 1077, 274, 36" CvTextArgument="Entry-Level (&lt; 2 ani)" CvType="CheckBox" DesignTimeRectangle="85, 1183, 319, 52" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aaname='{0}' class='ejobs-checkbox__checkbox' parentid='__nuxt' tag='DIV' /&gt;&quot;, v_SeniorityLevel)]" Guid="37af810e-bab5-4af8-a293-274c23ecf5a2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de Munca Noi Agent Bucuresti • 560 Joburi • Ianuarie 2026 - eJobs' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c6a1a915-49f2-4153-8b1d-a6140349e983" CvTextArea="83, 833, 172, 28" CvTextArgument="Nivel carieră" CvType="Text" DesignTimeRectangle="85, 826, 170, 42" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Nivel carieră' class='jobs-list-filters-desktop-expansion-panel__title' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Nivel carieră' /&gt;" Guid="1632331e-1b2d-4e48-bfdc-7b864c97c898" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="59c3fa3858736641600aec81eaad5b3c.png" xmlns="">0WrDs_uYozU-50pu_p5WrHA</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="v_SeniorityLevel" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

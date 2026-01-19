@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Locuri de Munca • 17319 Joburi • Ianua",
+  "Type": "Screen",
+  "Id": "0Ib5hMKdfUSdrAg0vDvLhg",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/TVcNEw5K7EC29jYA7h25jw",
+  "Created": "2026-01-17T16:10:05.1102974Z",
+  "Updated": "2026-01-17T16:10:05.1102974Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

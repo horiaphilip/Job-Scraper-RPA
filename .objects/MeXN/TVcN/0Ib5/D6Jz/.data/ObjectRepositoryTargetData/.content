@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="V14kX8Jsv0yuDF14hcuyjQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ejobs.ro/locuri-de-munca/full-time/mid-level" CVScreenId="546f071e-06d6-4613-9985-10facea771ac" CvTextArea="1593, 919, 68, 26" CvTextArgument="Dată" CvType="Text" DesignTimeRectangle="1595, 907, 66, 52" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ji-order-options__option' parentid='__nuxt' tag='DIV' /&gt;" Guid="07da24c0-0a7b-4580-a08b-c5bba67aa491" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de Munca Full time Mid-Level (2-5 ani) • 9215 Joburi • Ianuarie 2026 - eJobs' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6f314077d2721ee349bf61b1bc1c5e08.png" xmlns="">0Q_v-Zyoyc0SwvYE0ZgE0og</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

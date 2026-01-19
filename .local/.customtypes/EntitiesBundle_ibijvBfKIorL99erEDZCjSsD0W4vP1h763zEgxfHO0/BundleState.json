@@ -1,0 +1,40 @@
+{
+  "assemblyStates": {
+    "Studio.Generated.TypedDataTable2": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric\u00601_2|DataTable|3P6fEi7gtG3HaLrzrfUwrKyqPiuFtsceGfXjCrx0qQ",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    },
+    "Studio.Generated.TypedDataTable3": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable3",
+        "hash": "NExtractDataGeneric\u00601_1|DataTable|12y9aWBBZJcv2L33XQs2HqWWLqurh0YvrpwkU3q4Veg",
+        "assemblyName": "Studio.Generated.TypedDataTable3"
+      }
+    },
+    "Studio.Generated.TypedDataTable1": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric\u00601_1|DataTable|wnNWRMJhi02cFBggwJgdWvidG5yf18zhT8Hx44Gjc",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    "Studio.Generated.TypedDataTable5": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable5",
+        "hash": "NExtractDataGeneric\u00601_2|DataTable|12y9aWBBZJcv2L33XQs2HqWWLqurh0YvrpwkU3q4Veg",
+        "assemblyName": "Studio.Generated.TypedDataTable5"
+      }
+    }
+  }
+}

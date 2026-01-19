@@ -1,0 +1,397 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Scrape_BestJobs" this:Scrape_BestJobs.in_SeniorityLevel="Senior (5-10 ani)" this:Scrape_BestJobs.in_JobType="Part time" this:Scrape_BestJobs.in_Location="Cluj-Napoca" this:Scrape_BestJobs.in_Keyword="agent" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_MaxResults" Type="InArgument(x:String)" />
+    <x:Property Name="out_Results" Type="OutArgument(sd:DataTable)" />
+    <x:Property Name="in_SeniorityLevel" Type="InArgument(x:String)" />
+    <x:Property Name="in_JobType" Type="InArgument(x:String)" />
+    <x:Property Name="in_Location" Type="InArgument(x:String)" />
+    <x:Property Name="in_Keyword" Type="InArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>Scrape_BestJobs_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable4</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable5</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Scrape_BestJobs" sap:VirtualizedContainerService.HintSize="801,6479.000000000001" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:BuildDataTable DataTable="[out_Results]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="570,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;JobTitle&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;Company&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Location&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;JobUrl&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Keyword&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;SeniorityLevel&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;JobType&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;ScrapeDate&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Locuri de munca • Ianuarie 2026  Bestj" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="570,6364" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="568,6169.5" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="534,6105.5" sap2010:WorkflowViewState.IdRef="Sequence_4">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="sd:DataTable" Name="dtraw" />
+                <Variable x:TypeArguments="sd:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
+                <Variable x:TypeArguments="x:String" Name="v_JobTitle" />
+                <Variable x:TypeArguments="x:String" Name="v_Company" />
+                <Variable x:TypeArguments="x:String" Name="v_CurrentUrl" />
+                <Variable x:TypeArguments="x:String" Default="Senior (5-10 ani)" Name="v_SeniorityLevel" />
+                <Variable x:TypeArguments="x:String" Default="Full time" Name="v_JobType" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:MaximizeWindow Window="{x:Null}" DisplayName="Maximize Window" sap:VirtualizedContainerService.HintSize="500,61" sap2010:WorkflowViewState.IdRef="MaximizeWindow_4" />
+              <Assign DisplayName="Assign v_JobType from argument" sap:VirtualizedContainerService.HintSize="500,180" sap2010:WorkflowViewState.IdRef="Assign_3">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[v_JobType]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">[in_JobType]</InArgument>
+                </Assign.Value>
+              </Assign>
+              <Assign DisplayName="Map SeniorityLevel for BestJobs" sap:VirtualizedContainerService.HintSize="500,180" sap2010:WorkflowViewState.IdRef="Assign_4">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[v_SeniorityLevel]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">[If(in_SeniorityLevel.ToLower.Contains("junior"), "Entry (0-2 ani)", If(in_SeniorityLevel.ToLower.Contains("mid"), "Middle (2-5 ani)", If(in_SeniorityLevel.ToLower.Contains("senior"), "Senior (5-10 ani)", in_SeniorityLevel)))]</InArgument>
+                </Assign.Value>
+              </Assign>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into ''INPUT navbar_keyword''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,251" sap2010:WorkflowViewState.IdRef="NTypeInto_10" InteractionMode="SameAsCard" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Text="[in_Keyword]" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca" CVScreenId="f580ad84-7ee5-4dae-9a2b-af8e111bca46" CvElementArea="136, 192, 423, 104" CvType="InputBox" DesignTimeRectangle="205, 198, 352, 96" DesignTimeScaleFactor="2" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='navbar_keyword' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='navbar_keyword' tag='INPUT' type='text' class='rounded-md border-0 bg-transparent text-base ' placeholder='Job, oraș, angajator' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="600460cf-aae0-47d8-ba8d-422cf3f7ae74" InformativeScreenshot="f136011783e90a4cfb46fc14b57ae53c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+                <uix:NTypeInto.VerifyOptions>
+                  <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                  </uix:VerifyExecutionTypeIntoOptions>
+                </uix:NTypeInto.VerifyOptions>
+              </uix:NTypeInto>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,416.5" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_6" InteractionMode="HardwareEvents" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5" />
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''BUTTON''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_29" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti/agent" CVScreenId="f580ad84-7ee5-4dae-9a2b-af8e111bca46" CvElementArea="575, 198, 119, 93" CvType="Button" DesignTimeRectangle="581, 204, 108, 84" DesignTimeScaleFactor="2" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl type='button' tag='BUTTON' class='inline-flex items-center justify-center transition-all duration-200 disabled:opacity-60 outline-none text-tiny px-3.5 py-2 font-medium border hover:shadow-md border-transparent disabled:shadow-none text-ink-medium bg-ink-medium/10 hover:bg-ink-light hover:text-surface disabled:bg-ink-medium/10 disabled:text-ink-medium rounded disabled:cursor-not-allowed' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="33721ba2-ad51-4c85-b873-a9c51e15c3fe" InformativeScreenshot="827494f6250a5a6ba502a4873fa2d9a0.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''LocațieBucurești''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_30" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca/agent" CVScreenId="ac5654d4-6ad9-4bdd-b23e-9323858d746b" CvTextArea="1707, 631, 112, 36" CvTextArgument="Locație" CvType="Text" DesignTimeRectangle="1709, 623, 756, 48" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='Locație' parentid='headlessui-dialog-panel-:rh:' tag='SPAN' type='' class='block font-bold' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Locație' /&gt;" Guid="bb028238-f38c-4c4d-a808-f2591be85858" InformativeScreenshot="b78e8ae352993dff40d6b46238c4656c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target DesignTimeRectangle="1677, 591, 876, 154" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='LocațieAlege' parentid='headlessui-dialog-panel-:rh:' tag='BUTTON' type='button' class='flex w-full items-center border-b border-b-surface-100 p-4 text-left hover:bg-surface-50' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Locație&amp;#xA;Alege' /&gt;" Guid="e3388335-f3d1-401b-a197-77aab599d5cb" SearchSteps="FuzzySelector" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into ''(din listă, min. 3 cara…''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,251" sap2010:WorkflowViewState.IdRef="NTypeInto_11" InteractionMode="SameAsCard" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Text="[in_Location]" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti/part-time/entry-0-2-ani/agent/recent" CVScreenId="e7feda58-4cdd-4ba0-af50-04dbfab08ce5" CvTextArea="1789, 457, 186, 34" CvTextArgument="ex. București" CvType="Text" DesignTimeRectangle="1717, 424, 816, 100" DesignTimeScaleFactor="2" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='locations' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='locations' tag='INPUT' type='text' class='valid:!border-input pl-9 pr-10' placeholder='ex. București' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="e8697d8b-6f9e-4bc1-b829-be65fce5a440" InformativeScreenshot="476c15152865d2e074ecf9e7cd312b3e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="e7feda58-4cdd-4ba0-af50-04dbfab08ce5" CvTextArea="1883, 371, 334, 30" CvTextArgument="(din listă, min. 3 caractere)" CvType="Text" DesignTimeRectangle="1885, 371, 331, 33" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='(din listă, min. 3 caractere)' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='(din listă, min. 3 caractere)' tag='SPAN' type='' class='ml-1.5 font-normal text-ink-light' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='(din listă, min. 3 caractere)' /&gt;" Guid="76ab41e3-3458-46eb-820a-d9d7223c3833" SearchSteps="FuzzySelector, CV" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+                <uix:NTypeInto.VerifyOptions>
+                  <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                  </uix:VerifyExecutionTypeIntoOptions>
+                </uix:NTypeInto.VerifyOptions>
+              </uix:NTypeInto>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,437.5" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_7" InteractionMode="HardwareEvents" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Shortcuts="[d(hk)][k(Down)][u(hk)][d(hk)][k(Enter)][u(hk)]" Version="V5" />
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''BUTTON''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_31" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti,strainatate/agent" CVScreenId="f580ad84-7ee5-4dae-9a2b-af8e111bca46" CvElementArea="575, 198, 119, 93" CvType="Button" DesignTimeRectangle="581, 204, 108, 84" DesignTimeScaleFactor="2" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl type='button' tag='BUTTON' class='inline-flex items-center justify-center transition-all duration-200 disabled:opacity-60 outline-none text-tiny px-3.5 py-2 font-medium border hover:shadow-md border-transparent disabled:shadow-none text-ink-medium bg-ink-medium/10 hover:bg-ink-light hover:text-surface disabled:bg-ink-medium/10 disabled:text-ink-medium rounded disabled:cursor-not-allowed' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="6624da06-5d6d-41ed-b7b7-f28592eb5921" InformativeScreenshot="b0692a9aa6026e2d63d424304c69b280.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''ExperiențăAlege''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_32" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti,strainatate/agent" DesignTimeRectangle="1677, 899, 876, 154" DesignTimeScaleFactor="2" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='ExperiențăAlege' parentid='headlessui-dialog-panel-:r15:' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='ExperiențăAlege' parentid='headlessui-dialog-panel-:r15:' tag='BUTTON' type='button' class='flex w-full items-center border-b border-b-surface-100 p-4 text-left hover:bg-surface-50' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Experiență&amp;#xA;Alege' /&gt;" Guid="c28f2f07-384a-45d0-88f1-6b9ccbcf25b2" InformativeScreenshot="bb87e5eebc0cf3e2118ee7e5614797a7.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target DesignTimeRectangle="1709, 931, 756, 48" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Experiență' parentid='headlessui-dialog-panel-:r15:' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Experiență' parentid='headlessui-dialog-panel-:r15:' tag='SPAN' type='' class='block font-bold' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Experiență' /&gt;" Guid="f424f415-0ee7-4daf-bfc3-472b79fde62e" SearchSteps="FuzzySelector" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''unchecked''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_33" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca" DesignTimeRectangle="1765, 589, 234, 42" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl parentid='headlessui-dialog-panel-:rh:' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='SPAN' type='' class='ml-2 leading-tight pt-px' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='{0}' /&gt;&quot;, v_SeniorityLevel)]" Guid="ed10bffa-cba5-4a06-a9b8-230cb289af91" InformativeScreenshot="17c20f2f1e50fc4f873b6ec6f40115bd.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None" />
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''BUTTON''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_34" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti,strainatate/entry-0-2-ani/agent" CVScreenId="f580ad84-7ee5-4dae-9a2b-af8e111bca46" CvElementArea="575, 198, 119, 93" CvType="Button" DesignTimeRectangle="581, 204, 108, 84" DesignTimeScaleFactor="2" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl type='button' tag='BUTTON' class='inline-flex items-center justify-center transition-all duration-200 disabled:opacity-60 outline-none text-tiny px-3.5 py-2 font-medium border hover:shadow-md border-transparent disabled:shadow-none text-ink-medium bg-ink-medium/10 hover:bg-ink-light hover:text-surface disabled:bg-ink-medium/10 disabled:text-ink-medium rounded disabled:cursor-not-allowed' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="adabfa72-9ddf-477e-84a7-b2d7251b51cd" InformativeScreenshot="720f2ebeb0c5959fd285520059cc22b2.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Tip muncă preferatAlege''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_35" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti,strainatate/entry-0-2-ani/agent" DesignTimeRectangle="1677, 1053, 876, 154" DesignTimeScaleFactor="2" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Tip muncă preferatAlege' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Tip muncă preferatAlege' tag='BUTTON' type='button' class='flex w-full items-center border-b border-b-surface-100 p-4 text-left hover:bg-surface-50' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Tip muncă preferat&amp;#xA;Alege' /&gt;" Guid="74d829c6-3c41-4be3-be6f-88d231e20ce0" InformativeScreenshot="ce91a6c0cc6fdc7cb92261636abe55ba.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target DesignTimeRectangle="1709, 1085, 756, 48" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Tip muncă preferat' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Tip muncă preferat' tag='SPAN' type='' class='block font-bold' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Tip muncă preferat' /&gt;" Guid="fb6b7a33-e6b7-4997-b3ec-067d4d5470a2" SearchSteps="FuzzySelector" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''unchecked''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_36" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-cluj-napoca/senior-5-10-ani/agent" CVScreenId="62793e8e-3211-4e94-b743-78ea175d04e7" CvTextArea="1763, 447, 136, 28" CvTextArgument="[string.Format(&quot;{0}&quot;, v_JobType)]" CvType="Text" DesignTimeRectangle="1765, 367, 120, 42" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aaname='{0}' tag='SPAN' /&gt;&quot;, v_JobType)]" Guid="9955ae22-fa5e-4e18-90d7-ffef4a00575d" InformativeScreenshot="f932d9077476f26e3e1da1ef17830e9e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None" />
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''BUTTON''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_37" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti,strainatate/part-time/entry-0-2-ani/agent" CVScreenId="f580ad84-7ee5-4dae-9a2b-af8e111bca46" CvElementArea="575, 198, 119, 93" CvType="Button" DesignTimeRectangle="581, 204, 108, 84" DesignTimeScaleFactor="2" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl type='button' tag='BUTTON' class='inline-flex items-center justify-center transition-all duration-200 disabled:opacity-60 outline-none text-tiny px-3.5 py-2 font-medium border hover:shadow-md border-transparent disabled:shadow-none text-ink-medium bg-ink-medium/10 hover:bg-ink-light hover:text-surface disabled:bg-ink-medium/10 disabled:text-ink-medium rounded disabled:cursor-not-allowed' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b545c2ce-8223-4fa8-98d2-291dad5d9739" InformativeScreenshot="10faac73d53fcdd636b902777233c85b.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''OrdonareRelevanță''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_39" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti,strainatate/part-time/entry-0-2-ani/agent" DesignTimeRectangle="1677, 437, 876, 154" DesignTimeScaleFactor="2" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='OrdonareRelevanță' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='OrdonareRelevanță' tag='BUTTON' type='button' class='flex w-full items-center border-b border-b-surface-100 p-4 text-left hover:bg-surface-50' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ordonare&amp;#xA;Relevanță' /&gt;" Guid="63601697-0b4a-42b1-a0c7-6c07986c69e6" InformativeScreenshot="abf0c01cef6ab2cfd63dadae2e74f2a6.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target DesignTimeRectangle="1709, 469, 756, 48" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Ordonare' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Ordonare' tag='SPAN' type='' class='block font-bold' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ordonare' /&gt;" Guid="f4ec1368-8974-41a1-8525-5f71468a8d8c" SearchSteps="FuzzySelector" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''unchecked''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,198.5" sap2010:WorkflowViewState.IdRef="NClick_38" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="bestjobs.eu/locuri-de-munca-in-bucuresti,strainatate/part-time/entry-0-2-ani/agent" DesignTimeRectangle="1717, 511, 816, 50" DesignTimeScaleFactor="2" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='3' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' tag='LABEL' class='w-full scroll-mt-20 flex cursor-pointer items-center mb-3 last:mb-0 py-0.5 text-ink-medium hover:text-ink has-[:checked]:text-ink' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Data activării' /&gt;" Guid="7b3b12f9-69b2-4bed-89a1-0d1b749a239b" InformativeScreenshot="d0cf3af5a54e4ab5d16b27fd77cc5e40.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+              <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[ExtractDataTable]" DisplayName="Extract Table Data 'AcasaLocuri de muncaClu…'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='JobUrl'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='href'&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="500,147" sap2010:WorkflowViewState.IdRef="NExtractData_2" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Version="V5">
+                <uix:NExtractData.Target>
+                  <uix:TargetAnchorable BrowserURL="https://www.bestjobs.eu/locuri-de-munca-in-cluj-napoca/part-time/senior-5-10-ani/agent/recent" DesignTimeRectangle="13, 349, 2530, 1864" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div' parentid='__next' tag='DIV' /&gt;" Guid="2463842e-f6b5-4115-af67-76f216dad782" InformativeScreenshot="29eda0564d261a9676f52b4c41dba531.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NExtractData.Target>
+              </uix:NExtractData>
+              <ui:LogMessage DisplayName="Log Extracted Data" sap:VirtualizedContainerService.HintSize="500,180" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Extracted &quot; + ExtractDataTable.Rows.Count.ToString]" />
+              <ForEach x:TypeArguments="sd:DataRow" DisplayName="For Each Job URL" sap:VirtualizedContainerService.HintSize="500,1376" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[ExtractDataTable.Rows.Cast(Of DataRow)()]">
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="jobRow" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Process Job" sap:VirtualizedContainerService.HintSize="450,1190.5" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Assign DisplayName="Get Current URL" sap:VirtualizedContainerService.HintSize="416,180" sap2010:WorkflowViewState.IdRef="Assign_5">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[v_CurrentUrl]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[jobRow("JobUrl").ToString]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <ui:LogMessage DisplayName="Log Current URL" sap:VirtualizedContainerService.HintSize="416,180" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Processing: &quot; + v_CurrentUrl]" />
+                    <uix:NGoToUrl DisplayName="Navigate To Job Page" sap:VirtualizedContainerService.HintSize="416,127.5" sap2010:WorkflowViewState.IdRef="NGoToUrl_1" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" Url="[v_CurrentUrl]" Version="V5" />
+                    <Delay DisplayName="Wait for page load" Duration="[TimeSpan.FromSeconds(2)]" sap:VirtualizedContainerService.HintSize="416,127.5" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                    <uix:NGetText DisplayName="Get Text 'Joburi de Meditații și …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,147" sap2010:WorkflowViewState.IdRef="NGetText_3" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" TextString="[v_JobTitle]" Version="V5">
+                      <uix:NGetText.Target>
+                        <uix:TargetAnchorable BrowserURL="bestjobs.eu/loc-de-munca/joburi-de-meditatii-si-predare-in-romania-10" ContentHash="N7zp0V4zOUmADQ_Rmf92ng" DesignTimeRectangle="97, 597, 685, 195" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='hover:text-primary' parentid='__next' tag='A' /&gt;" Guid="303e2c58-f2bb-4a3b-9dfd-085f7379b731" InformativeScreenshot="ba26efb748066d4ef21dcf365506ae21.png" Reference="4LkGm1hx1kmltz3qmDuhgQ/DTeM6wn-NEWT77AY_OP1gQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Joburi de Meditații și Predare în România - Job remote- SAS SUPERPROF - BestJobs.eu' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NGetText.Target>
+                    </uix:NGetText>
+                    <uix:NGetText DisplayName="Get Text 'Superprof'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,147" sap2010:WorkflowViewState.IdRef="NGetText_4" ScopeIdentifier="057859a9-e967-4d58-b79a-f1160639a9b6" TextString="[v_Company]" Version="V5">
+                      <uix:NGetText.Target>
+                        <uix:TargetAnchorable BrowserURL="bestjobs.eu/loc-de-munca/joburi-de-meditatii-si-predare-in-romania-10" ContentHash="9AFQFLKU2U-GGCBDjrSGGQ" DesignTimeRectangle="249, 1207, 147, 48" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='__next' tag='A' type='' class='inline-flex items-center justify-center transition-all duration-200 disabled:opacity-60 outline-none text-base hover:underline disabled:no-underline text-primary hover:text-primary-light disabled:text-primary rounded disabled:cursor-not-allowed hover:!no-underline' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="ebe0d360-7bd3-46e7-b024-693154ce0878" InformativeScreenshot="210764e66b84869cecffed9a57c02321.png" Reference="4LkGm1hx1kmltz3qmDuhgQ/cr36KNMvV0yK3A3ZpqUOcQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Joburi de Meditații și Predare în România - Job remote- SAS SUPERPROF - BestJobs.eu' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NGetText.Target>
+                    </uix:NGetText>
+                    <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{v_JobTitle, v_Company, in_Location, v_CurrentUrl, in_Keyword, in_SeniorityLevel, in_JobType, DateTime.Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;)}]" DataTable="[out_Results]" DisplayName="Add Data Row to out_Results" sap:VirtualizedContainerService.HintSize="416,217.5" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+                  </Sequence>
+                </ActivityAction>
+              </ForEach>
+              <ui:LogMessage DisplayName="Log Final Results" sap:VirtualizedContainerService.HintSize="500,180" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Total jobs scraped: &quot; + out_Results.Rows.Count.ToString]" />
+              <ui:LogMessage DisplayName="Log Sample Data" sap:VirtualizedContainerService.HintSize="500,171" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Sample data (first 3 rows):&quot; + vbCrLf + String.Join(vbCrLf, out_Results.AsEnumerable().Take(3).Select(Function(r) &quot;JobTitle: &quot; + r(&quot;JobTitle&quot;).ToString + &quot; | Company: &quot; + r(&quot;Company&quot;).ToString + &quot; | Location: &quot; + r(&quot;Location&quot;).ToString + &quot; | URL: &quot; + r(&quot;JobUrl&quot;).ToString))]" />
+            </Sequence>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-13, -13, 2586, 1530" BrowserType="Chrome" ContentHash="nc14K0ZbwEKEUAtFaUl4kA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAAHVSURBVDhPlZK9a1RBFMUf+I3gR2MhCIIoiCBCKrXwQTJndhGx8YkoO3cSYa1SiFiqkMY/IGIldlqkEAMx8uZMXLWwiVZWKhZ2ggoRo0Qxrsxm3jr7RNEDt3j33PObr5dlWZYJ1YwhbhVPDm4I3/8tSzwUomucnqh7/yTxeBQAQjyvemNObbfERSHO2xLHbCdfP5hKlACWWyW2hZ4hrsZeVQsBmHfy1fV8CuiK0xdCzzp1QIgfNUhXqKeLqWLtnwHEopQYiv07MfTC+MZ+Q9xb+VaTfwOEejM+21wnc81dQtVpOXWkN0c1Gf1l69TuXwDicX2rVSjIeHVOiI+pb4grvwM82uHGjceJYqpYVfmWGBficwqwxN0UwJ7xQO9rcWSvENfbHNkcvDOzzU3GD+8JzyoeZ0OwN+vgEoC6GcnfhPguxJfREjus141Q4czi9bUwa6iPR8CNPsB6nEq2t2idKiwxJsRXe7+xU4hn8Yjhst+uzOmTfUB4VyFeR2O6t5LTE9W9tEpsFOJlssir9tOhNX1AkDh1WIil8PPE916IwNuWjVyIDzG8NDqHQwPhSuLUsBDvk5Vqpd+FmXpuQKdnjm4Vpy8LMS/Ep1jz1qtLtpNvqc//BMFoWfRzRnY1AAAAAElFTkSuQmCC" InformativeScreenshot="5713b5892677520201981c647f8db0ef.jpg" Reference="4LkGm1hx1kmltz3qmDuhgQ/8BxIJRhg9E-ub91dBiy6dg" Selector="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" Url="https://www.bestjobs.eu" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

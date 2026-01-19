@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Superprof",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "cr36KNMvV0yK3A3ZpqUOcQ",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/cr36KNMvV0yK3A3ZpqUOcQ",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg",
+  "Created": "2026-01-19T12:04:53.5638416Z",
+  "Updated": "2026-01-19T12:04:53.5638416Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

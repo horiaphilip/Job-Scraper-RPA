@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="K1jRWvaiikWQuqDwtBMK4w" Reference="4LkGm1hx1kmltz3qmDuhgQ/JMFA4jud4Uuu-JyjBQpKKg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ejobs.ro/locuri-de-munca/bucuresti/mid-level/agent/sort-publish" CVScreenId="a91da4a7-c59c-4cdc-804d-3610759603d8" CvElementArea="81, 782, 55, 52" CvTextArea="149, 791, 120, 28" CvTextArgument="Full time" CvType="CheckBox" DesignTimeRectangle="85, 781, 184, 52" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aaname='{0}' class='ejobs-checkbox__checkbox' parentid='__nuxt' tag='DIV' /&gt;&quot;, v_JobType)]" Guid="c432340c-e039-49fb-96c6-e9fea17e51c5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de Munca Noi Agent Mid-Level (2-5 ani) Bucuresti • 345 Joburi • Ianuarie 2026 - eJobs' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a91da4a7-c59c-4cdc-804d-3610759603d8" CvTextArea="81, 679, 170, 34" CvTextArgument="Tipul jobului" CvType="Text" DesignTimeRectangle="85, 672, 167, 42" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Tipul jobului' class='jobs-list-filters-desktop-expansion-panel__title' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Tipul jobului' /&gt;" Guid="ba267bf9-67ba-4633-a864-07ce0594527c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="30069a907f8357d2836e561803799fbc.png" xmlns="">0OZRbOYQZHkeyiqU7ku9iZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="Full time" Name="v_JobType" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

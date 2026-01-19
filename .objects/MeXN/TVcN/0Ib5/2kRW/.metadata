@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Nivel carieră(1)",
+  "Type": "Element",
+  "Id": "2kRWEJ8qG0mraMIl9Djc1A",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/2kRWEJ8qG0mraMIl9Djc1A",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg",
+  "Created": "2026-01-17T19:08:33.2846838Z",
+  "Updated": "2026-01-17T19:08:33.2846838Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

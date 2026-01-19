@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9AFQFLKU2U-GGCBDjrSGGQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bestjobs.eu/loc-de-munca/joburi-de-meditatii-si-predare-in-romania-10" DesignTimeRectangle="249, 1207, 147, 48" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='__next' tag='A' type='' class='inline-flex items-center justify-center transition-all duration-200 disabled:opacity-60 outline-none text-base hover:underline disabled:no-underline text-primary hover:text-primary-light disabled:text-primary rounded disabled:cursor-not-allowed hover:!no-underline' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="ebe0d360-7bd3-46e7-b024-693154ce0878" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Joburi de Meditații și Predare în România - Job remote- SAS SUPERPROF - BestJobs.eu' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="210764e66b84869cecffed9a57c02321.png" xmlns="">0NgmTDl7E-0qXUigvgA63_g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

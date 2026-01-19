@@ -1,0 +1,167 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|w9xqCVYtpHDnFweeLBwQOYfgAmvOnWled0XIEVA",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "JobTitle",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "JobUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Company",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Location",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "ScrapeDate",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|wnNWRMJhi02cFBggwJgdWvidG5yf18zhT8Hx44Gjc",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|tEniSLHkdkp3z9gAUeCbg4T6e3jHOJqix8POsT38WBk",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "JobTitle",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "JobUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Company",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Location",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|3P6fEi7gtG3HaLrzrfUwrKyqPiuFtsceGfXjCrx0qQ",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 3,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|6jaeoYBzW3GeXTSw3YT9rt1aXsCo2rBldf2hnzZCI",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "JobUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable3",
+        "hash": "NExtractDataGeneric`1_1|DataTable|12y9aWBBZJcv2L33XQs2HqWWLqurh0YvrpwkU3q4Veg",
+        "assemblyName": "Studio.Generated.TypedDataTable3"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 4,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|6jaeoYBzW3GeXTSw3YT9rt1aXsCo2rBldf2hnzZCI",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "JobUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable4",
+        "hash": "NExtractDataGeneric`1_2|DataTable|12y9aWBBZJcv2L33XQs2HqWWLqurh0YvrpwkU3q4Veg",
+        "assemblyName": "Studio.Generated.TypedDataTable4"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 5,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|6jaeoYBzW3GeXTSw3YT9rt1aXsCo2rBldf2hnzZCI",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "JobUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable5",
+        "hash": "NExtractDataGeneric`1_2|DataTable|12y9aWBBZJcv2L33XQs2HqWWLqurh0YvrpwkU3q4Veg",
+        "assemblyName": "Studio.Generated.TypedDataTable5"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 6,
+        "idRef": "NExtractDataGeneric`1_3",
+        "hash": "NExtractDataGeneric`1_3|DataTable|tEniSLHkdkp3z9gAUeCbg4T6e3jHOJqix8POsT38WBk",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "JobTitle",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "JobUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Company",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Location",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable6",
+        "hash": "NExtractDataGeneric`1_3|DataTable|3P6fEi7gtG3HaLrzrfUwrKyqPiuFtsceGfXjCrx0qQ",
+        "assemblyName": "Studio.Generated.TypedDataTable6"
+      }
+    }
+  ]
+}

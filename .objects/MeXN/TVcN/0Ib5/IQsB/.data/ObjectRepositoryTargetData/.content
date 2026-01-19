@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VBwq5LwEQ0KT6TxPdgi08A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ejobs.ro/locuri-de-munca/bucuresti/mid-level/agent/sort-publish" CVScreenId="89c941e9-3364-488e-989b-2101e0bc8e90" CvElementArea="80, 878, 57, 53" CvTextArea="147, 889, 220, 34" CvTextArgument="Fără experiență" CvType="CheckBox" DesignTimeRectangle="85, 878, 283, 52" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Fără experiență' class='ejobs-checkbox__checkbox' parentid='__nuxt' tag='DIV' /&gt;" Guid="7fb3b3c8-58a4-4303-9d1c-24887f126947" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de Munca Noi Agent Mid-Level (2-5 ani) Bucuresti • 345 Joburi • Ianuarie 2026 - eJobs' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="89c941e9-3364-488e-989b-2101e0bc8e90" CvTextArea="83, 759, 172, 28" CvTextArgument="Nivel carieră" CvType="Text" DesignTimeRectangle="85, 753, 170, 42" ElementType="Text" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl aaname='{0}' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' class='jobs-list-filters-desktop-expansion-panel__title' matching:class='fuzzy' fuzzylevel:class='0.0' tag='SPAN' type='' check:innerText='Nivel carieră' /&gt;&quot;, v_SeniorityLevel)]" Guid="29516f1d-e6f6-48b3-92b2-41e1197bd858" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c954a622e09b1cccf816df3812b1831c.png" xmlns="">0Hd7k81ULxk2VcmoDyw-fVA</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="v_SeniorityLevel" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

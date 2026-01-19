@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="nc14K0ZbwEKEUAtFaUl4kA" Reference="4LkGm1hx1kmltz3qmDuhgQ/8BxIJRhg9E-ub91dBiy6dg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-13, -13, 2586, 1530" BrowserType="Chrome" ContentHash="1-Ijih6oh066ER7jQqK_lQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAAHVSURBVDhPlZK9a1RBFMUf+I3gR2MhCIIoiCBCKrXwQTJndhGx8YkoO3cSYa1SiFiqkMY/IGIldlqkEAMx8uZMXLWwiVZWKhZ2ggoRo0Qxrsxm3jr7RNEDt3j33PObr5dlWZYJ1YwhbhVPDm4I3/8tSzwUomucnqh7/yTxeBQAQjyvemNObbfERSHO2xLHbCdfP5hKlACWWyW2hZ4hrsZeVQsBmHfy1fV8CuiK0xdCzzp1QIgfNUhXqKeLqWLtnwHEopQYiv07MfTC+MZ+Q9xb+VaTfwOEejM+21wnc81dQtVpOXWkN0c1Gf1l69TuXwDicX2rVSjIeHVOiI+pb4grvwM82uHGjceJYqpYVfmWGBficwqwxN0UwJ7xQO9rcWSvENfbHNkcvDOzzU3GD+8JzyoeZ0OwN+vgEoC6GcnfhPguxJfREjus141Q4czi9bUwa6iPR8CNPsB6nEq2t2idKiwxJsRXe7+xU4hn8Yjhst+uzOmTfUB4VyFeR2O6t5LTE9W9tEpsFOJlssir9tOhNX1AkDh1WIil8PPE916IwNuWjVyIDzG8NDqHQwPhSuLUsBDvk5Vqpd+FmXpuQKdnjm4Vpy8LMS/Ep1jz1qtLtpNvqc//BMFoWfRzRnY1AAAAAElFTkSuQmCC" Reference="4LkGm1hx1kmltz3qmDuhgQ/8BxIJRhg9E-ub91dBiy6dg" Selector="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" Url="https://www.bestjobs.eu" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="5713b5892677520201981c647f8db0ef.jpg" xmlns="">0s2wjp9R6HEiSRw9ONAMQ9g</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

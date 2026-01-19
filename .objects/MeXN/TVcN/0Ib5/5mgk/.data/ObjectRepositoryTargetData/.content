@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UE0E8wP9tECk1hqsps-zGw" Reference="4LkGm1hx1kmltz3qmDuhgQ/5mgkay8JmEez3W_zUbz1CQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.bestjobs.eu/locuri-de-munca-in-cluj-napoca/part-time/senior-5-10-ani/agent/recent" DesignTimeRectangle="13, 349, 2530, 1864" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div' parentid='__next' tag='DIV' /&gt;" Guid="fd9c1015-ea9d-4baa-8ab2-a910155d39e5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de munca • Ianuarie 2026 | Bestjobs.eu' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b866b8c8aba5232155216944091ec22e.png" xmlns="">0rLvj_vOthUqRp42bAT4Aew</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractDataGeneric</x:String>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="NF_o_UiMAU2i1ujal0DzKA" Reference="4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-13, -13, 2586, 1530" BrowserType="Chrome" ContentHash="edyqdJLXDEWL_OH2Tmaz3g" IconBase64="iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAWJQAAFiUBSVIk8AAABGZJREFUeF7lXDtuFEEQ3SP4CA6Rdi2RcgFzAHMBLgDkRvLCbgAiM4LABEZ2RoJN5sBaOcOQ4AgT2QnC2SInJiv0Zral3erqmarunv0+6cmyZ7qn63VV9Wem3WpVgLrra9Tr7FCvM6DexhX1OrQY3BgWbX7Zfkbde+vcrlqgUGk0r3hB2W/vq4WgXufpSEG/osXmEB7B7Z3AyN15wWXjDre7QNnz3s3LSe4JZcwvpduHOJzICUWS8G9adg7Get+7uBrs3l9rFWMlv7AqfNHpIvlNd7x/u0m094jo+PkkDx6Xf+f3N8sBBGg2+b15QHTyiujiiOjullS4/kZ0fliKwuvLyo0rCCBcyEA0HoZojQ5h+Jvoy7ZffybmF2D3YWl4bjQkRF4Bzt7xZucHhIDI/NmRzCMAGvTnkje1WSCv8HZEMF0AGI9emQXgcbw9RqYJMEvjHRJFiBdgHox3SBAhXoB5Md7h0xO/jQrGCXD2nj/ehn+3RDc/iX6dlrz+Xv6eAsw3IkYHuwB4SAxgdN3sbneT6Hib6G+kd12e+nXW0C4AesuKr4fllJjXVcVYIaoEFmgTAJVbgF5Pmb3BI6yhgVkor6eCNgEQr1rA+L0tv44Y/jjitVfD4AV6Aayxf/Lar2OcWBYjc4N1DUb4WDwBIcfrCFAvAFxZCyx9eXlHt0rkQBZHuVAm/7DFS4SBunj5APUCWJIfYpeXB88P+J0+qsSztEEZfnoBENMahAyoMx5eURcKlhykXCzpBECPaiEZUTV6QNi6fFG0wZiDLj77dQjUCVBlAIc03kuuC8Mxo5Tu50RvWneWlMOhTgBMSjTA+oCXBSVoYjSUMDUItYUxrwCS6lL4SPdNlMmwrTbXAtxc+veBCAcsba3uLmEmAkgPhVHSCMKTZUycVyEkMqNOgCaSIIAhEz2e6u4SJG8UqBNAcuMQeM+CFgFzQTkd1gkASm4sITgROuR3NousEyEw5MYcVTsz0xRBM8yaBICiWoS8AERClVZ2bmKEVaK7T+t1HNhI4c8NUC8AkpsFdRshyCvIDXgzjJWelDxj9x6rOoBRLwCoDQMAoZD6ujs2eYZWowJtAlgbBBGUyUhkjAcohz9HmwCgxQscqjY6QsROUczESBqGK2gXwOoF44AQVQ10H1PETowMse9oFwBMHc7QszASRKPxM/VNEzK/IfYd4wQApaFslsCwyduoYLwAUDvmxUUTmMnLUXAeREgwHkwTAJylCInGg+kCgNMWQbuRqmAeARxjJi5WYKNDudDRMK8AILwBQ1tuZOz1ceYXwBETnhxC4Osz7fZ5BFuNH4ZyHz3grY42T2BiVPcxRR4O4QHT/VgaPQnDMNcf/1gav7u9gOlx0MIn48KF1SCOzuDQgHdhVeiOzUw9DOaB/fY+OzTV8LmB+eLkoalChP4KHZ3pBw5QUm8lEmKX2z2BkScsYzgMgz3PUeaE9kehkkXlwIt5DQohymN1GCUWyCuK2S3a3MW/AOB2jeM/mANV4cRfHYYAAAAASUVORK5CYII=" Reference="4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg" Selector="&lt;html app='chrome.exe' title='Locuri de Munca • 16915 Joburi • Ianuarie 2026 - eJobs' /&gt;" Url="https://www.ejobs.ro/locuri-de-munca" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="632385bae359ed5247afcd8422102bb0.jpg" xmlns="">0jpn7zU04EEqK1mI5SwgLmw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

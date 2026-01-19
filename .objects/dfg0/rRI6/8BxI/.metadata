@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Locuri de munca • Ianuarie 2026  Bestj",
+  "Type": "Screen",
+  "Id": "8BxIJRhg9E-ub91dBiy6dg",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/8BxIJRhg9E-ub91dBiy6dg",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/rRI67RZBuEWDATQCOcgRoA",
+  "Created": "2026-01-19T12:50:54.0790314Z",
+  "Updated": "2026-01-19T12:50:54.0790314Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

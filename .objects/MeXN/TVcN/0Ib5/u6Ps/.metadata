@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Industrii",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "u6PsaQ-JekyVO7IQllNFjA",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/u6PsaQ-JekyVO7IQllNFjA",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg",
+  "Created": "2026-01-17T19:27:26.4001411Z",
+  "Updated": "2026-01-17T19:27:26.4001411Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "AcasaLocuri de muncaClu…",
+  "Type": "Element",
+  "Id": "5mgkay8JmEez3W_zUbz1CQ",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/5mgkay8JmEez3W_zUbz1CQ",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg",
+  "Created": "2026-01-19T11:34:21.5804645Z",
+  "Updated": "2026-01-19T11:34:21.5804645Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

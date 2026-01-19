@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Tipul jobului",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "QqjY0o0ELk6HQtIUF3xWbw",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/QqjY0o0ELk6HQtIUF3xWbw",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg",
+  "Created": "2026-01-17T16:48:36.941664Z",
+  "Updated": "2026-01-17T16:48:36.941664Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
