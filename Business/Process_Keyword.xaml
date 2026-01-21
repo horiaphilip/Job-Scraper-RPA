@@ -150,6 +150,18 @@
               <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_Results">[dtEJobs]</OutArgument>
             </ui:InvokeWorkflowFile.Arguments>
           </ui:InvokeWorkflowFile>
+          <If Condition="[dtEJobs IsNot Nothing AndAlso dtEJobs.Rows.Count > resultsPerSite AndAlso resultsPerSite > 0]" DisplayName="Limit eJobs Results" sap:VirtualizedContainerService.HintSize="416,200" sap2010:WorkflowViewState.IdRef="If_LimitEJobs">
+            <If.Then>
+              <Assign DisplayName="Truncate dtEJobs" sap:VirtualizedContainerService.HintSize="380,60" sap2010:WorkflowViewState.IdRef="Assign_TruncateEJobs">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="sd:DataTable">[dtEJobs]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="sd:DataTable">[dtEJobs.AsEnumerable().Take(resultsPerSite).CopyToDataTable()]</InArgument>
+                </Assign.Value>
+              </Assign>
+            </If.Then>
+          </If>
           <ui:MergeDataTable Destination="[dtAllJobs]" DisplayName="Merge eJobs Results" sap:VirtualizedContainerService.HintSize="416,172" sap2010:WorkflowViewState.IdRef="MergeDataTable_1" MissingSchemaAction="Add" Source="[dtEJobs]" />
           <ui:LogMessage DisplayName="Log eJobs Success" sap:VirtualizedContainerService.HintSize="416,171" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;  ✓ eJobs: &quot; + dtEJobs.Rows.Count.ToString + &quot; jobs&quot;]" />
         </Sequence>
@@ -176,7 +188,7 @@
           <ui:LogMessage DisplayName="Log BestJobs Start" sap:VirtualizedContainerService.HintSize="416,180" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;  Scraping BestJobs...&quot;]" />
           <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke Scrape_BestJobs" sap:VirtualizedContainerService.HintSize="416,186" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Business\Scrape_BestJobs.xaml">
             <ui:InvokeWorkflowFile.Arguments>
-              <InArgument x:TypeArguments="x:String" x:Key="in_MaxResults" />
+              <InArgument x:TypeArguments="x:Int32" x:Key="in_MaxResults">[resultsPerSite]</InArgument>
               <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_Results">[dtBestJobs]</OutArgument>
               <InArgument x:TypeArguments="x:String" x:Key="in_SeniorityLevel">[in_SeniorityLevel]</InArgument>
               <InArgument x:TypeArguments="x:String" x:Key="in_JobType">[in_JobType]</InArgument>
@@ -184,6 +196,18 @@
               <InArgument x:TypeArguments="x:String" x:Key="in_Keyword">[in_Keyword]</InArgument>
             </ui:InvokeWorkflowFile.Arguments>
           </ui:InvokeWorkflowFile>
+          <If Condition="[dtBestJobs IsNot Nothing AndAlso dtBestJobs.Rows.Count > resultsPerSite AndAlso resultsPerSite > 0]" DisplayName="Limit BestJobs Results" sap:VirtualizedContainerService.HintSize="416,200" sap2010:WorkflowViewState.IdRef="If_LimitBestJobs">
+            <If.Then>
+              <Assign DisplayName="Truncate dtBestJobs" sap:VirtualizedContainerService.HintSize="380,60" sap2010:WorkflowViewState.IdRef="Assign_TruncateBestJobs">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="sd:DataTable">[dtBestJobs]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="sd:DataTable">[dtBestJobs.AsEnumerable().Take(resultsPerSite).CopyToDataTable()]</InArgument>
+                </Assign.Value>
+              </Assign>
+            </If.Then>
+          </If>
           <ui:MergeDataTable Destination="[dtAllJobs]" DisplayName="Merge BestJobs Results" sap:VirtualizedContainerService.HintSize="416,172" sap2010:WorkflowViewState.IdRef="MergeDataTable_2" MissingSchemaAction="Add" Source="[dtBestJobs]" />
           <ui:LogMessage DisplayName="Log BestJobs Success" sap:VirtualizedContainerService.HintSize="416,171" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;  ✓ BestJobs: &quot; + dtBestJobs.Rows.Count.ToString + &quot; jobs&quot;]" />
         </Sequence>
@@ -231,14 +255,60 @@
         <InArgument x:TypeArguments="x:String">[Directory.CreateDirectory(Path.Combine(Environment.CurrentDirectory, "Data", "Output")).FullName + Path.DirectorySeparatorChar + "JobResults_" + in_Keyword + "_" + DateTime.Now.ToString("yyyyMMdd_HHmmss") + ".xlsx"]</InArgument>
       </Assign.Value>
     </Assign>
-    <ui:WriteRange StartingCell="{x:Null}" WorkbookPathResource="{x:Null}" DataTable="[dtAllJobs]" DisplayName="Write Range to Excel" sap:VirtualizedContainerService.HintSize="452,148" sap2010:WorkflowViewState.IdRef="WriteRange_1" SheetName="Jobs" WorkbookPath="[excelFilePath]" />
-    <ui:LogMessage DisplayName="Log Excel Created" sap:VirtualizedContainerService.HintSize="452,176" sap2010:WorkflowViewState.IdRef="LogMessage_Excel" Level="Info" Message="[&quot;Excel file created: &quot; + excelFilePath]" />
-    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="AI - Invoke Workflow File (Business\AI.xaml)" sap:VirtualizedContainerService.HintSize="452,173" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Business\AI.xaml">
-      <ui:InvokeWorkflowFile.Arguments>
-        <OutArgument x:TypeArguments="x:String" x:Key="out_ReportPath" />
-        <InArgument x:TypeArguments="x:String" x:Key="in_UserEmail" />
-        <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtAllJobs">[dtAllJobs]</InArgument>
-      </ui:InvokeWorkflowFile.Arguments>
-    </ui:InvokeWorkflowFile>
+    <!-- Try-Catch for Excel Export -->
+    <TryCatch DisplayName="Try Write Excel" sap:VirtualizedContainerService.HintSize="452,400" sap2010:WorkflowViewState.IdRef="TryCatch_Excel">
+      <TryCatch.Try>
+        <Sequence DisplayName="Write Excel" sap:VirtualizedContainerService.HintSize="400,250" sap2010:WorkflowViewState.IdRef="Sequence_Excel">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:WriteRange StartingCell="{x:Null}" WorkbookPathResource="{x:Null}" DataTable="[dtAllJobs]" DisplayName="Write Range to Excel" sap:VirtualizedContainerService.HintSize="364,148" sap2010:WorkflowViewState.IdRef="WriteRange_1" SheetName="Jobs" WorkbookPath="[excelFilePath]" />
+          <ui:LogMessage DisplayName="Log Excel Created" sap:VirtualizedContainerService.HintSize="364,92" sap2010:WorkflowViewState.IdRef="LogMessage_Excel" Level="Info" Message="[&quot;Excel file created: &quot; + excelFilePath]" />
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch_Excel">
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="excelException" />
+            </ActivityAction.Argument>
+            <ui:LogMessage DisplayName="Log Excel Export Failed" sap:VirtualizedContainerService.HintSize="364,92" sap2010:WorkflowViewState.IdRef="LogMessage_ExcelFail" Level="Error" Message="[&quot;Failed to export to Excel: &quot; + excelException.Message]" />
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+
+    <!-- Try-Catch for AI Report Generation -->
+    <TryCatch DisplayName="Try AI Report" sap:VirtualizedContainerService.HintSize="452,400" sap2010:WorkflowViewState.IdRef="TryCatch_AI">
+      <TryCatch.Try>
+        <Sequence DisplayName="Generate AI Report" sap:VirtualizedContainerService.HintSize="400,250" sap2010:WorkflowViewState.IdRef="Sequence_AI">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="AI - Invoke Workflow File (Business\AI.xaml)" sap:VirtualizedContainerService.HintSize="364,173" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Business\AI.xaml">
+            <ui:InvokeWorkflowFile.Arguments>
+              <OutArgument x:TypeArguments="x:String" x:Key="out_ReportPath" />
+              <InArgument x:TypeArguments="x:String" x:Key="in_UserEmail" />
+              <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtAllJobs">[dtAllJobs]</InArgument>
+            </ui:InvokeWorkflowFile.Arguments>
+          </ui:InvokeWorkflowFile>
+          <ui:LogMessage DisplayName="Log AI Report Success" sap:VirtualizedContainerService.HintSize="364,92" sap2010:WorkflowViewState.IdRef="LogMessage_AISuccess" Level="Info" Message="[&quot;AI report generated successfully&quot;]" />
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch_AI">
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="aiException" />
+            </ActivityAction.Argument>
+            <ui:LogMessage DisplayName="Log AI Report Failed" sap:VirtualizedContainerService.HintSize="364,92" sap2010:WorkflowViewState.IdRef="LogMessage_AIFail" Level="Warn" Message="[&quot;AI report generation failed: &quot; + aiException.Message]" />
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
   </Sequence>
 </Activity>

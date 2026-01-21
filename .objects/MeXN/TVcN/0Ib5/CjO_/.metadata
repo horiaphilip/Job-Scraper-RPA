@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Joburi",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "CjO_lsoQ2k-v0j1nYlcDdA",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/CjO_lsoQ2k-v0j1nYlcDdA",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/0Ib5hMKdfUSdrAg0vDvLhg",
+  "Created": "2026-01-20T13:10:39.6219966Z",
+  "Updated": "2026-01-20T13:10:39.6219966Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

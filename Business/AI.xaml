@@ -227,6 +227,6 @@
         </isactr:FieldObject>
       </isactr:ConnectorActivity.FieldObjects>
     </isactr:ConnectorActivity>
-    <ui:WriteTextFile File="{x:Null}" Output="{x:Null}" DisplayName="Write Text File" FileName="Data/Output/AI_JobReport.html" sap:VirtualizedContainerService.HintSize="450,167.5" sap2010:WorkflowViewState.IdRef="WriteTextFile_2" Text="[aiResult]" />
+    <ui:WriteTextFile File="{x:Null}" Output="{x:Null}" DisplayName="Write Text File" FileName="[&quot;Data/Output/AI_JobReport_&quot; + DateTime.Now.ToString(&quot;yyyyMMdd_HHmmss&quot;) + &quot;.html&quot;]" sap:VirtualizedContainerService.HintSize="450,167.5" sap2010:WorkflowViewState.IdRef="WriteTextFile_2" Text="[aiResult]" />
   </Sequence>
 </Activity>

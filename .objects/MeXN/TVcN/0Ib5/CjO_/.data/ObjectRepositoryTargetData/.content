@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GmQkI_4QJU2sWAdPUF_vRQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ejobs.ro/locuri-de-munca" CVScreenId="c24d8b12-f440-4c73-8503-50863b5103c3" CvTextArea="115, 333, 120, 62" CvTextArgument="Djobs" CvType="Text" DesignTimeRectangle="51, 338, 184, 56" ElementType="Icon" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl class='shared-header-web-logo__svg' tag='svg' type='' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="8e1b95d5-4874-4370-8f25-943c43d171b6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Locuri de Munca • 18687 Joburi • Ianuarie 2026 - eJobs' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c24d8b12-f440-4c73-8503-50863b5103c3" CvTextArea="291, 349, 94, 36" CvTextArgument="Joburi" CvType="Text" DesignTimeRectangle="299, 340, 86, 52" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='layout-header__item' parentid='__nuxt' tag='DIV' type='' aaname='Joburi' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Joburi' /&gt;" Guid="9c120809-1fa3-44f7-a431-f030495b7f1f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4b387085f556aabf462f4465540be489.png" xmlns="">0LBVzF5pgFECZS23VsrYYCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

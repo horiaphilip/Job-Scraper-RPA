@@ -1,0 +1,14 @@
+﻿{
+  "Name": "path Vector",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "DiG4P5Mx5EuDPXGBZDYvyA",
+  "Reference": "4LkGm1hx1kmltz3qmDuhgQ/DiG4P5Mx5EuDPXGBZDYvyA",
+  "ParentRef": "4LkGm1hx1kmltz3qmDuhgQ/8BxIJRhg9E-ub91dBiy6dg",
+  "Created": "2026-01-20T13:12:15.3646763Z",
+  "Updated": "2026-01-20T13:12:15.3646763Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.24.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

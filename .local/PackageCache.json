@@ -6,7 +6,7 @@
         "Version": "3.3.1"
       },
       "Assemblies": [
-        "C:\\Users\\Horia\\.nuget\\packages\\bouncycastle.cryptography\\2.3.1\\lib/net6.0/BouncyCastle.Cryptography.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1\\lib/net6.0/BouncyCastle.Cryptography.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\closedxml\\0.105.0\\lib/netstandard2.1/ClosedXML.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\closedxml.parser\\2.0.0\\lib/netstandard2.1/ClosedXML.Parser.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\csvhelper\\33.0.1\\lib/net8.0/CsvHelper.dll",
@@ -60,6 +60,115 @@
     },
     {
       "Package": {
+        "Id": "UiPath.GSuite.Activities",
+        "Version": "3.5.11"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1\\lib/net6.0/BouncyCastle.Cryptography.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis\\1.70.0\\lib/net6.0/Google.Apis.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.auth\\1.70.0\\lib/net6.0/Google.Apis.Auth.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.calendar.v3\\1.55.0.2554\\lib/netstandard2.0/Google.Apis.Calendar.v3.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.core\\1.70.0\\lib/net6.0/Google.Apis.Core.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.docs.v1\\1.55.0.2379\\lib/netstandard2.0/Google.Apis.Docs.v1.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.drive.v3\\1.61.0.3082\\lib/netstandard2.0/Google.Apis.Drive.v3.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.drivelabels.v2\\1.61.0.3079\\lib/netstandard2.0/Google.Apis.DriveLabels.v2.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.forms.v1\\1.56.0.2623\\lib/netstandard2.0/Google.Apis.Forms.v1.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.gmail.v1\\1.70.0.3833\\lib/net6.0/Google.Apis.Gmail.v1.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.peopleservice.v1\\1.55.0.2567\\lib/netstandard2.0/Google.Apis.PeopleService.v1.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.script.v1\\1.55.0.2555\\lib/netstandard2.0/Google.Apis.Script.v1.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.sheets.v4\\1.55.0.2371\\lib/netstandard2.0/Google.Apis.Sheets.v4.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.tasks.v1\\1.61.0.3015\\lib/netstandard2.0/Google.Apis.Tasks.v1.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\lib/net8.0/Microsoft.Extensions.DependencyInjection.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.3\\lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\mimekit\\4.13.0\\lib/net8.0/MimeKit.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\newtonsoft.json\\13.0.3\\lib/net6.0/Newtonsoft.Json.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.context\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Context.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.coordination\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Coordination.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.interop.waithandles\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Interop.WaitHandles.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.oop\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Oop.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.tasks\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Tasks.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.cancellation\\1.1.2\\lib/netstandard2.0/Nito.Cancellation.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.collections.deque\\1.1.1\\lib/netstandard2.0/Nito.Collections.Deque.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.disposables\\2.2.1\\lib/netstandard2.1/Nito.Disposables.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nodatime\\2.4.7\\lib/netstandard2.0/NodaTime.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.activities.viewmodels\\1.20251103.2\\lib/net6.0-windows7.0/System.Activities.ViewModels.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.io.abstractions\\3.0.10\\lib/netstandard2.0/System.IO.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.linq.async\\6.0.1\\lib/net6.0/System.Linq.Async.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.linq.async.queryable\\6.0.1\\lib/net6.0/System.Linq.Async.Queryable.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.management\\7.0.2\\runtimes/win/lib/net7.0/System.Management.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.runtime.caching\\6.0.0\\runtimes/win/lib/net6.0/System.Runtime.Caching.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.activities.runtimegovernance\\1.1.7\\lib/net6.0-windows7.0/UiPath.Activities.RuntimeGovernance.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.codedworkflows\\24.10.1\\lib/net6.0-windows7.0/UiPath.CodedWorkflows.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.connectionclient\\2.0.14\\lib/net6.0/ConnectionClient.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11\\lib/net6.0-windows7.0/UiPath.GSuite.Activities.Api.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11\\lib/net6.0-windows7.0/UiPath.GSuite.Activities.Design.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11\\lib/net6.0-windows7.0/UiPath.GSuite.Activities.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11\\lib/net6.0-windows7.0/UiPath.GSuite.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.opentelemetry.contracts\\2.6.1\\lib/netstandard2.0/UiPath.OpenTelemetry.Contracts.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.platform\\25.12.0\\lib/net6.0-windows7.0/UiPath.Platform.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.telemetry.client\\2.6.1\\lib/netstandard2.0/TelemetryClient.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11"
+    },
+    {
+      "Package": {
+        "Id": "UiPath.IntegrationService.Activities",
+        "Version": "1.22.0"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.hosting.abstractions\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Hosting.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.hosting.server.abstractions\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Hosting.Server.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Http.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.http.extensions\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Http.Extensions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Http.Features.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.staticfiles\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.StaticFiles.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.configuration\\8.0.0\\lib/net8.0/Microsoft.Extensions.Configuration.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\lib/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.configuration.binder\\8.0.0\\lib/net8.0/Microsoft.Extensions.Configuration.Binder.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\lib/net8.0/Microsoft.Extensions.DependencyInjection.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.3\\lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.diagnostics\\8.0.1\\lib/net8.0/Microsoft.Extensions.Diagnostics.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\8.0.1\\lib/net8.0/Microsoft.Extensions.Diagnostics.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\8.0.0\\lib/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.hosting.abstractions\\8.0.1\\lib/net8.0/Microsoft.Extensions.Hosting.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.http\\8.0.1\\lib/net8.0/Microsoft.Extensions.Http.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.http.polly\\8.0.12\\lib/netstandard2.0/Microsoft.Extensions.Http.Polly.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.logging\\8.0.1\\lib/net8.0/Microsoft.Extensions.Logging.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.3\\lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.options\\9.0.3\\lib/net8.0/Microsoft.Extensions.Options.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\8.0.0\\lib/net8.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.3\\lib/net8.0/Microsoft.Extensions.Primitives.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.webencoders\\8.0.11\\lib/net8.0/Microsoft.Extensions.WebEncoders.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.net.http.headers\\2.3.0\\lib/netstandard2.0/Microsoft.Net.Http.Headers.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\newtonsoft.json\\13.0.3\\lib/net6.0/Newtonsoft.Json.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.context\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Context.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.coordination\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Coordination.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.interop.waithandles\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Interop.WaitHandles.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.oop\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Oop.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.tasks\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Tasks.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.cancellation\\1.1.2\\lib/netstandard2.0/Nito.Cancellation.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.collections.deque\\1.1.1\\lib/netstandard2.0/Nito.Collections.Deque.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\nito.disposables\\2.2.1\\lib/netstandard2.1/Nito.Disposables.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\polly\\7.2.4\\lib/netstandard2.0/Polly.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\polly.contrib.waitandretry\\1.1.1\\lib/netstandard2.0/Polly.Contrib.WaitAndRetry.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\polly.extensions.http\\3.0.0\\lib/netstandard2.0/Polly.Extensions.Http.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.activities.viewmodels\\1.20251103.2\\lib/net6.0-windows7.0/System.Activities.ViewModels.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.io.abstractions\\3.0.10\\lib/netstandard2.0/System.IO.Abstractions.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.runtime.caching\\6.0.0\\runtimes/win/lib/net6.0/System.Runtime.Caching.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.connectionclient\\2.0.14\\lib/net6.0/ConnectionClient.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0\\lib/net8.0/UiPath.IntegrationService.Activities.Runtime.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0\\lib/net8.0/UiPath.IntegrationService.Activities.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.adapters\\1.0.0\\lib/net8.0/UiPath.IntegrationService.Adapters.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.client\\1.0.0\\lib/net8.0/UiPath.IntegrationService.Client.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.opentelemetry.contracts\\2.6.1\\lib/netstandard2.0/UiPath.OpenTelemetry.Contracts.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.platform\\25.12.0\\lib/net6.0-windows7.0/UiPath.Platform.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.telemetry.client\\2.6.1\\lib/netstandard2.0/TelemetryClient.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0"
+    },
+    {
+      "Package": {
         "Id": "UiPath.System.Activities",
         "Version": "25.10.4"
       },
@@ -76,7 +185,7 @@
         "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.signalr.client.core\\6.0.36\\lib/net6.0/Microsoft.AspNetCore.SignalR.Client.Core.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.signalr.common\\6.0.36\\lib/net6.0/Microsoft.AspNetCore.SignalR.Common.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.signalr.protocols.json\\6.0.36\\lib/net6.0/Microsoft.AspNetCore.SignalR.Protocols.Json.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\5.0.0\\lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\microsoft.codeanalysis.common\\4.5.0-2.22527.10\\lib/netcoreapp3.1/Microsoft.CodeAnalysis.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\microsoft.codeanalysis.csharp\\4.5.0-2.22527.10\\lib/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\microsoft.codeanalysis.visualbasic\\4.5.0-2.22527.10\\lib/netcoreapp3.1/Microsoft.CodeAnalysis.VisualBasic.dll",
@@ -130,7 +239,7 @@
         "C:\\Users\\Horia\\.nuget\\packages\\system.io.abstractions\\3.0.10\\lib/netstandard2.0/System.IO.Abstractions.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\system.io.pipelines\\9.0.0\\lib/net8.0/System.IO.Pipelines.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\system.io.ports\\6.0.0\\runtimes/win/lib/net6.0/System.IO.Ports.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\system.management\\6.0.2\\runtimes/win/lib/net6.0/System.Management.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.management\\7.0.2\\runtimes/win/lib/net7.0/System.Management.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\system.management.automation\\7.2.24\\runtimes/win/lib/net6.0/System.Management.Automation.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\system.net.http.winhttphandler\\6.0.1\\runtimes/win/lib/net6.0/System.Net.Http.WinHttpHandler.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\system.private.servicemodel\\4.9.0\\lib/netstandard2.0/System.Private.ServiceModel.dll",
@@ -188,7 +297,7 @@
         "C:\\Users\\Horia\\.nuget\\packages\\system.activities.viewmodels\\1.20251103.2\\lib/net6.0-windows7.0/System.Activities.ViewModels.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\system.io.abstractions\\3.0.10\\lib/netstandard2.0/System.IO.Abstractions.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\system.io.pipelines\\9.0.0\\lib/net8.0/System.IO.Pipelines.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\system.management\\6.0.2\\runtimes/win/lib/net6.0/System.Management.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\system.management\\7.0.2\\runtimes/win/lib/net7.0/System.Management.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\system.runtime.caching\\6.0.0\\runtimes/win/lib/net6.0/System.Runtime.Caching.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\uipath.codedworkflows\\24.10.1\\lib/net6.0-windows7.0/UiPath.CodedWorkflows.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\uipath.documentprocessing.contracts\\1.31.0-alpha.9908356\\lib/net6.0/UiPath.DocumentProcessing.Contracts.dll",
@@ -322,59 +431,22 @@
     },
     {
       "Package": {
-        "Id": "UiPath.IntegrationService.Activities",
-        "Version": "1.22.0"
+        "Id": "UiPathTeam.Gmail.Activities",
+        "Version": "2.0.0"
       },
       "Assemblies": [
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.hosting.abstractions\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Hosting.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.hosting.server.abstractions\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Hosting.Server.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Http.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.http.extensions\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Http.Extensions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.Http.Features.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.aspnetcore.staticfiles\\2.3.0\\lib/netstandard2.0/Microsoft.AspNetCore.StaticFiles.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.configuration\\8.0.0\\lib/net8.0/Microsoft.Extensions.Configuration.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\lib/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.configuration.binder\\8.0.0\\lib/net8.0/Microsoft.Extensions.Configuration.Binder.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\lib/net8.0/Microsoft.Extensions.DependencyInjection.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.3\\lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.diagnostics\\8.0.1\\lib/net8.0/Microsoft.Extensions.Diagnostics.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\8.0.1\\lib/net8.0/Microsoft.Extensions.Diagnostics.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\8.0.0\\lib/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.hosting.abstractions\\8.0.1\\lib/net8.0/Microsoft.Extensions.Hosting.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.http\\8.0.1\\lib/net8.0/Microsoft.Extensions.Http.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.http.polly\\8.0.12\\lib/netstandard2.0/Microsoft.Extensions.Http.Polly.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.logging\\8.0.1\\lib/net8.0/Microsoft.Extensions.Logging.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.3\\lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.options\\9.0.3\\lib/net8.0/Microsoft.Extensions.Options.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\8.0.0\\lib/net8.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.3\\lib/net8.0/Microsoft.Extensions.Primitives.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.extensions.webencoders\\8.0.11\\lib/net8.0/Microsoft.Extensions.WebEncoders.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.net.http.headers\\2.3.0\\lib/netstandard2.0/Microsoft.Net.Http.Headers.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1\\lib/net6.0/BouncyCastle.Cryptography.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis\\1.70.0\\lib/net6.0/Google.Apis.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.auth\\1.70.0\\lib/net6.0/Google.Apis.Auth.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.core\\1.70.0\\lib/net6.0/Google.Apis.Core.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.gmail.v1\\1.70.0.3833\\lib/net6.0/Google.Apis.Gmail.v1.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\mimekit\\4.13.0\\lib/net8.0/MimeKit.dll",
         "C:\\Users\\Horia\\.nuget\\packages\\newtonsoft.json\\13.0.3\\lib/net6.0/Newtonsoft.Json.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.context\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Context.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.coordination\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Coordination.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.interop.waithandles\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Interop.WaitHandles.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.oop\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Oop.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\nito.asyncex.tasks\\5.1.2\\lib/netstandard2.0/Nito.AsyncEx.Tasks.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\nito.cancellation\\1.1.2\\lib/netstandard2.0/Nito.Cancellation.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\nito.collections.deque\\1.1.1\\lib/netstandard2.0/Nito.Collections.Deque.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\nito.disposables\\2.2.1\\lib/netstandard2.1/Nito.Disposables.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\polly\\7.2.4\\lib/netstandard2.0/Polly.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\polly.contrib.waitandretry\\1.1.1\\lib/netstandard2.0/Polly.Contrib.WaitAndRetry.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\polly.extensions.http\\3.0.0\\lib/netstandard2.0/Polly.Extensions.Http.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\system.activities.viewmodels\\1.20251103.2\\lib/net6.0-windows7.0/System.Activities.ViewModels.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\system.io.abstractions\\3.0.10\\lib/netstandard2.0/System.IO.Abstractions.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\system.runtime.caching\\6.0.0\\runtimes/win/lib/net6.0/System.Runtime.Caching.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.connectionclient\\2.0.14\\lib/net6.0/ConnectionClient.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0\\lib/net8.0/UiPath.IntegrationService.Activities.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0\\lib/net8.0/UiPath.IntegrationService.Activities.Runtime.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.adapters\\1.0.0\\lib/net8.0/UiPath.IntegrationService.Adapters.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.client\\1.0.0\\lib/net8.0/UiPath.IntegrationService.Client.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.opentelemetry.contracts\\2.6.1\\lib/netstandard2.0/UiPath.OpenTelemetry.Contracts.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.platform\\25.12.0\\lib/net6.0-windows7.0/UiPath.Platform.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.telemetry.client\\2.6.1\\lib/netstandard2.0/TelemetryClient.dll"
+        "C:\\Users\\Horia\\.nuget\\packages\\system.management\\7.0.2\\runtimes/win/lib/net7.0/System.Management.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipathteam.gmail.activities\\2.0.0\\lib/net6.0-windows7.0/UiPathTeam.Gmail.Activities.Designer.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipathteam.gmail.activities\\2.0.0\\lib/net6.0-windows7.0/UiPathTeam.Gmail.Activities.dll"
       ],
-      "Path": "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0"
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\uipathteam.gmail.activities\\2.0.0"
     }
   ],
   "Conflicts": [],
@@ -410,7 +482,7 @@
     },
     "BouncyCastle.Cryptography": {
       "Id": "BouncyCastle.Cryptography",
-      "Version": "2.3.1",
+      "Version": "2.5.1",
       "Dependencies": []
     },
     "ClosedXML": {
@@ -498,6 +570,180 @@
       "Id": "ExtendedNumerics.BigDecimal",
       "Version": "2025.1001.2.129",
       "Dependencies": []
+    },
+    "Google.Apis": {
+      "Id": "Google.Apis",
+      "Version": "1.70.0",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis.Core",
+          "Item2": "[1.70.0, )"
+        }
+      ]
+    },
+    "Google.Apis.Auth": {
+      "Id": "Google.Apis.Auth",
+      "Version": "1.70.0",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis.Core",
+          "Item2": "[1.70.0, )"
+        },
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.70.0, )"
+        },
+        {
+          "Item1": "System.Management",
+          "Item2": "[7.0.2, )"
+        }
+      ]
+    },
+    "Google.Apis.Calendar.v3": {
+      "Id": "Google.Apis.Calendar.v3",
+      "Version": "1.55.0.2554",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.55.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.55.0, )"
+        }
+      ]
+    },
+    "Google.Apis.Core": {
+      "Id": "Google.Apis.Core",
+      "Version": "1.70.0",
+      "Dependencies": [
+        {
+          "Item1": "Newtonsoft.Json",
+          "Item2": "[13.0.3, )"
+        }
+      ]
+    },
+    "Google.Apis.Docs.v1": {
+      "Id": "Google.Apis.Docs.v1",
+      "Version": "1.55.0.2379",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.55.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.55.0, )"
+        }
+      ]
+    },
+    "Google.Apis.Drive.v3": {
+      "Id": "Google.Apis.Drive.v3",
+      "Version": "1.61.0.3082",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.61.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.61.0, )"
+        }
+      ]
+    },
+    "Google.Apis.DriveLabels.v2": {
+      "Id": "Google.Apis.DriveLabels.v2",
+      "Version": "1.61.0.3079",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.61.0, )"
+        }
+      ]
+    },
+    "Google.Apis.Forms.v1": {
+      "Id": "Google.Apis.Forms.v1",
+      "Version": "1.56.0.2623",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.56.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.56.0, )"
+        }
+      ]
+    },
+    "Google.Apis.Gmail.v1": {
+      "Id": "Google.Apis.Gmail.v1",
+      "Version": "1.70.0.3833",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.70.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.70.0, )"
+        }
+      ]
+    },
+    "Google.Apis.PeopleService.v1": {
+      "Id": "Google.Apis.PeopleService.v1",
+      "Version": "1.55.0.2567",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.55.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.55.0, )"
+        }
+      ]
+    },
+    "Google.Apis.Script.v1": {
+      "Id": "Google.Apis.Script.v1",
+      "Version": "1.55.0.2555",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.55.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.55.0, )"
+        }
+      ]
+    },
+    "Google.Apis.Sheets.v4": {
+      "Id": "Google.Apis.Sheets.v4",
+      "Version": "1.55.0.2371",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.55.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.55.0, )"
+        }
+      ]
+    },
+    "Google.Apis.Tasks.v1": {
+      "Id": "Google.Apis.Tasks.v1",
+      "Version": "1.61.0.3015",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.61.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.61.0, )"
+        }
+      ]
     },
     "Markdig.Signed": {
       "Id": "Markdig.Signed",
@@ -763,7 +1009,7 @@
     },
     "Microsoft.Bcl.AsyncInterfaces": {
       "Id": "Microsoft.Bcl.AsyncInterfaces",
-      "Version": "5.0.0",
+      "Version": "6.0.0",
       "Dependencies": []
     },
     "Microsoft.CodeAnalysis.Analyzers": {
@@ -1454,15 +1700,15 @@
     },
     "Microsoft.Win32.Registry": {
       "Id": "Microsoft.Win32.Registry",
-      "Version": "4.7.0",
+      "Version": "5.0.0",
       "Dependencies": [
         {
           "Item1": "System.Security.AccessControl",
-          "Item2": "[4.7.0, )"
+          "Item2": "[5.0.0, )"
         },
         {
           "Item1": "System.Security.Principal.Windows",
-          "Item2": "[4.7.0, )"
+          "Item2": "[5.0.0, )"
         }
       ]
     },
@@ -1666,6 +1912,20 @@
         {
           "Item1": "Mime-Detective",
           "Item2": "[23.6.1, )"
+        }
+      ]
+    },
+    "MimeKit": {
+      "Id": "MimeKit",
+      "Version": "4.13.0",
+      "Dependencies": [
+        {
+          "Item1": "System.Security.Cryptography.Pkcs",
+          "Item2": "[8.0.1, )"
+        },
+        {
+          "Item1": "BouncyCastle.Cryptography",
+          "Item2": "[2.5.1, )"
         }
       ]
     },
@@ -2010,6 +2270,11 @@
     "NLog": {
       "Id": "NLog",
       "Version": "4.7.15",
+      "Dependencies": []
+    },
+    "NodaTime": {
+      "Id": "NodaTime",
+      "Version": "2.4.7",
       "Dependencies": []
     },
     "NPOI": {
@@ -2390,7 +2655,7 @@
     },
     "System.CodeDom": {
       "Id": "System.CodeDom",
-      "Version": "6.0.0",
+      "Version": "7.0.0",
       "Dependencies": []
     },
     "System.Collections": {
@@ -2466,6 +2731,11 @@
           "Item2": "[6.0.0, )"
         }
       ]
+    },
+    "System.ComponentModel.Annotations": {
+      "Id": "System.ComponentModel.Annotations",
+      "Version": "5.0.0",
+      "Dependencies": []
     },
     "System.ComponentModel.Composition": {
       "Id": "System.ComponentModel.Composition",
@@ -3034,6 +3304,26 @@
         }
       ]
     },
+    "System.Linq.Async": {
+      "Id": "System.Linq.Async",
+      "Version": "6.0.1",
+      "Dependencies": [
+        {
+          "Item1": "Microsoft.Bcl.AsyncInterfaces",
+          "Item2": "[6.0.0, )"
+        }
+      ]
+    },
+    "System.Linq.Async.Queryable": {
+      "Id": "System.Linq.Async.Queryable",
+      "Version": "6.0.1",
+      "Dependencies": [
+        {
+          "Item1": "System.Linq.Async",
+          "Item2": "[6.0.1, )"
+        }
+      ]
+    },
     "System.Linq.Expressions": {
       "Id": "System.Linq.Expressions",
       "Version": "4.3.0",
@@ -3110,11 +3400,11 @@
     },
     "System.Management": {
       "Id": "System.Management",
-      "Version": "6.0.2",
+      "Version": "7.0.2",
       "Dependencies": [
         {
           "Item1": "System.CodeDom",
-          "Item2": "[6.0.0, )"
+          "Item2": "[7.0.0, )"
         }
       ]
     },
@@ -4823,6 +5113,112 @@
         }
       ]
     },
+    "UiPath.GSuite.Activities": {
+      "Id": "UiPath.GSuite.Activities",
+      "Version": "3.5.11",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis.Calendar.v3",
+          "Item2": "[1.55.0.2554, )"
+        },
+        {
+          "Item1": "Google.Apis.Docs.v1",
+          "Item2": "[1.55.0.2379, )"
+        },
+        {
+          "Item1": "Google.Apis.Drive.v3",
+          "Item2": "[1.61.0.3082, )"
+        },
+        {
+          "Item1": "Google.Apis.DriveLabels.v2",
+          "Item2": "[1.61.0.3079, )"
+        },
+        {
+          "Item1": "Google.Apis.Forms.v1",
+          "Item2": "[1.56.0.2623, )"
+        },
+        {
+          "Item1": "Google.Apis.Gmail.v1",
+          "Item2": "[1.55.0.2510, )"
+        },
+        {
+          "Item1": "Google.Apis.PeopleService.v1",
+          "Item2": "[1.55.0.2567, )"
+        },
+        {
+          "Item1": "Google.Apis.Script.v1",
+          "Item2": "[1.55.0.2555, )"
+        },
+        {
+          "Item1": "Google.Apis.Sheets.v4",
+          "Item2": "[1.55.0.2371, )"
+        },
+        {
+          "Item1": "Google.Apis.Tasks.v1",
+          "Item2": "[1.61.0.3015, )"
+        },
+        {
+          "Item1": "Microsoft.Extensions.DependencyInjection",
+          "Item2": "[6.0.0, )"
+        },
+        {
+          "Item1": "Microsoft.Win32.Registry",
+          "Item2": "[5.0.0, )"
+        },
+        {
+          "Item1": "MimeKit",
+          "Item2": "[2.10.0, )"
+        },
+        {
+          "Item1": "Newtonsoft.Json",
+          "Item2": "[13.0.3, )"
+        },
+        {
+          "Item1": "NodaTime",
+          "Item2": "[2.4.7, )"
+        },
+        {
+          "Item1": "System.Activities.ViewModels",
+          "Item2": "[1.0.0-20250814.2, )"
+        },
+        {
+          "Item1": "System.ComponentModel.Annotations",
+          "Item2": "[5.0.0, )"
+        },
+        {
+          "Item1": "System.Linq.Async.Queryable",
+          "Item2": "[6.0.1, )"
+        },
+        {
+          "Item1": "System.Runtime.Caching",
+          "Item2": "[6.0.0, )"
+        },
+        {
+          "Item1": "System.Security.Cryptography.ProtectedData",
+          "Item2": "[6.0.0, )"
+        },
+        {
+          "Item1": "UiPath.Activities.RuntimeGovernance",
+          "Item2": "[1.1.7, )"
+        },
+        {
+          "Item1": "UiPath.CodedWorkflows",
+          "Item2": "[24.10.0, )"
+        },
+        {
+          "Item1": "UiPath.ConnectionClient",
+          "Item2": "[2.0.9, )"
+        },
+        {
+          "Item1": "UiPath.Platform",
+          "Item2": "[24.12.3, )"
+        },
+        {
+          "Item1": "UiPath.Telemetry.Client",
+          "Item2": "[2.1.3, )"
+        }
+      ]
+    },
     "UiPath.ImageProcessing": {
       "Id": "UiPath.ImageProcessing",
       "Version": "23.4.0",
@@ -5452,6 +5848,28 @@
           "Item2": "[2.1.3, )"
         }
       ]
+    },
+    "UiPathTeam.Gmail.Activities": {
+      "Id": "UiPathTeam.Gmail.Activities",
+      "Version": "2.0.0",
+      "Dependencies": [
+        {
+          "Item1": "Google.Apis",
+          "Item2": "[1.70.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Auth",
+          "Item2": "[1.70.0, )"
+        },
+        {
+          "Item1": "Google.Apis.Gmail.v1",
+          "Item2": "[1.70.0.3833, )"
+        },
+        {
+          "Item1": "MimeKit",
+          "Item2": "[4.13.0, )"
+        }
+      ]
     }
   },
   "AllPackages": [
@@ -5498,12 +5916,12 @@
     {
       "Package": {
         "Id": "BouncyCastle.Cryptography",
-        "Version": "2.3.1"
+        "Version": "2.5.1"
       },
       "Assemblies": [
-        "C:\\Users\\Horia\\.nuget\\packages\\bouncycastle.cryptography\\2.3.1\\lib\\net6.0\\BouncyCastle.Cryptography.dll"
+        "C:\\Users\\Horia\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1\\lib\\net6.0\\BouncyCastle.Cryptography.dll"
       ],
-      "Path": "C:\\Users\\Horia\\.nuget\\packages\\bouncycastle.cryptography\\2.3.1"
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1"
     },
     {
       "Package": {
@@ -5604,6 +6022,136 @@
         "C:\\Users\\Horia\\.nuget\\packages\\extendednumerics.bigdecimal\\2025.1001.2.129\\lib\\net8.0\\ExtendedNumerics.BigDecimal.dll"
       ],
       "Path": "C:\\Users\\Horia\\.nuget\\packages\\extendednumerics.bigdecimal\\2025.1001.2.129"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis",
+        "Version": "1.70.0"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis\\1.70.0\\lib\\net6.0\\Google.Apis.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis\\1.70.0"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Auth",
+        "Version": "1.70.0"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.auth\\1.70.0\\lib\\net6.0\\Google.Apis.Auth.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.auth\\1.70.0"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Calendar.v3",
+        "Version": "1.55.0.2554"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.calendar.v3\\1.55.0.2554\\lib\\netstandard2.0\\Google.Apis.Calendar.v3.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.calendar.v3\\1.55.0.2554"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Core",
+        "Version": "1.70.0"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.core\\1.70.0\\lib\\net6.0\\Google.Apis.Core.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.core\\1.70.0"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Docs.v1",
+        "Version": "1.55.0.2379"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.docs.v1\\1.55.0.2379\\lib\\netstandard2.0\\Google.Apis.Docs.v1.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.docs.v1\\1.55.0.2379"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Drive.v3",
+        "Version": "1.61.0.3082"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.drive.v3\\1.61.0.3082\\lib\\netstandard2.0\\Google.Apis.Drive.v3.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.drive.v3\\1.61.0.3082"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.DriveLabels.v2",
+        "Version": "1.61.0.3079"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.drivelabels.v2\\1.61.0.3079\\lib\\netstandard2.0\\Google.Apis.DriveLabels.v2.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.drivelabels.v2\\1.61.0.3079"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Forms.v1",
+        "Version": "1.56.0.2623"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.forms.v1\\1.56.0.2623\\lib\\netstandard2.0\\Google.Apis.Forms.v1.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.forms.v1\\1.56.0.2623"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Gmail.v1",
+        "Version": "1.70.0.3833"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.gmail.v1\\1.70.0.3833\\lib\\net6.0\\Google.Apis.Gmail.v1.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.gmail.v1\\1.70.0.3833"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.PeopleService.v1",
+        "Version": "1.55.0.2567"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.peopleservice.v1\\1.55.0.2567\\lib\\netstandard2.0\\Google.Apis.PeopleService.v1.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.peopleservice.v1\\1.55.0.2567"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Script.v1",
+        "Version": "1.55.0.2555"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.script.v1\\1.55.0.2555\\lib\\netstandard2.0\\Google.Apis.Script.v1.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.script.v1\\1.55.0.2555"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Sheets.v4",
+        "Version": "1.55.0.2371"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.sheets.v4\\1.55.0.2371\\lib\\netstandard2.0\\Google.Apis.Sheets.v4.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.sheets.v4\\1.55.0.2371"
+    },
+    {
+      "Package": {
+        "Id": "Google.Apis.Tasks.v1",
+        "Version": "1.61.0.3015"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\google.apis.tasks.v1\\1.61.0.3015\\lib\\netstandard2.0\\Google.Apis.Tasks.v1.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\google.apis.tasks.v1\\1.61.0.3015"
     },
     {
       "Package": {
@@ -5788,12 +6336,12 @@
     {
       "Package": {
         "Id": "Microsoft.Bcl.AsyncInterfaces",
-        "Version": "5.0.0"
+        "Version": "6.0.0"
       },
       "Assemblies": [
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\5.0.0\\lib\\netstandard2.1\\Microsoft.Bcl.AsyncInterfaces.dll"
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\lib\\netstandard2.1\\Microsoft.Bcl.AsyncInterfaces.dll"
       ],
-      "Path": "C:\\Users\\Horia\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\5.0.0"
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0"
     },
     {
       "Package": {
@@ -6267,12 +6815,12 @@
     {
       "Package": {
         "Id": "Microsoft.Win32.Registry",
-        "Version": "4.7.0"
+        "Version": "5.0.0"
       },
       "Assemblies": [
-        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.win32.registry\\4.7.0\\runtimes\\win\\lib\\netstandard2.0\\Microsoft.Win32.Registry.dll"
+        "C:\\Users\\Horia\\.nuget\\packages\\microsoft.win32.registry\\5.0.0\\runtimes\\win\\lib\\netstandard2.0\\Microsoft.Win32.Registry.dll"
       ],
-      "Path": "C:\\Users\\Horia\\.nuget\\packages\\microsoft.win32.registry\\4.7.0"
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\microsoft.win32.registry\\5.0.0"
     },
     {
       "Package": {
@@ -6341,6 +6889,16 @@
         "C:\\Users\\Horia\\.nuget\\packages\\mime-detective.definitions.exhaustive\\23.6.1\\lib\\net6.0\\MimeDetective.Definitions.Exhaustive.dll"
       ],
       "Path": "C:\\Users\\Horia\\.nuget\\packages\\mime-detective.definitions.exhaustive\\23.6.1"
+    },
+    {
+      "Package": {
+        "Id": "MimeKit",
+        "Version": "4.13.0"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\mimekit\\4.13.0\\lib\\net8.0\\MimeKit.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\mimekit\\4.13.0"
     },
     {
       "Package": {
@@ -6487,6 +7045,16 @@
         "C:\\Users\\Horia\\.nuget\\packages\\nlog\\4.7.15\\lib\\netstandard2.0\\NLog.dll"
       ],
       "Path": "C:\\Users\\Horia\\.nuget\\packages\\nlog\\4.7.15"
+    },
+    {
+      "Package": {
+        "Id": "NodaTime",
+        "Version": "2.4.7"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\nodatime\\2.4.7\\lib\\netstandard2.0\\NodaTime.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\nodatime\\2.4.7"
     },
     {
       "Package": {
@@ -7092,12 +7660,12 @@
     {
       "Package": {
         "Id": "System.CodeDom",
-        "Version": "6.0.0"
+        "Version": "7.0.0"
       },
       "Assemblies": [
-        "C:\\Users\\Horia\\.nuget\\packages\\system.codedom\\6.0.0\\lib\\net6.0\\System.CodeDom.dll"
+        "C:\\Users\\Horia\\.nuget\\packages\\system.codedom\\7.0.0\\lib\\net7.0\\System.CodeDom.dll"
       ],
-      "Path": "C:\\Users\\Horia\\.nuget\\packages\\system.codedom\\6.0.0"
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\system.codedom\\7.0.0"
     },
     {
       "Package": {
@@ -7126,6 +7694,16 @@
         "C:\\Users\\Horia\\.nuget\\packages\\system.collections.immutable\\6.0.0\\lib\\net6.0\\System.Collections.Immutable.dll"
       ],
       "Path": "C:\\Users\\Horia\\.nuget\\packages\\system.collections.immutable\\6.0.0"
+    },
+    {
+      "Package": {
+        "Id": "System.ComponentModel.Annotations",
+        "Version": "5.0.0"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\lib\\netstandard2.1\\System.ComponentModel.Annotations.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0"
     },
     {
       "Package": {
@@ -7444,6 +8022,26 @@
     },
     {
       "Package": {
+        "Id": "System.Linq.Async",
+        "Version": "6.0.1"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\system.linq.async\\6.0.1\\lib\\net6.0\\System.Linq.Async.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\system.linq.async\\6.0.1"
+    },
+    {
+      "Package": {
+        "Id": "System.Linq.Async.Queryable",
+        "Version": "6.0.1"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\system.linq.async.queryable\\6.0.1\\lib\\net6.0\\System.Linq.Async.Queryable.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\system.linq.async.queryable\\6.0.1"
+    },
+    {
+      "Package": {
         "Id": "System.Linq.Expressions",
         "Version": "4.3.0"
       },
@@ -7455,12 +8053,12 @@
     {
       "Package": {
         "Id": "System.Management",
-        "Version": "6.0.2"
+        "Version": "7.0.2"
       },
       "Assemblies": [
-        "C:\\Users\\Horia\\.nuget\\packages\\system.management\\6.0.2\\runtimes\\win\\lib\\net6.0\\System.Management.dll"
+        "C:\\Users\\Horia\\.nuget\\packages\\system.management\\7.0.2\\runtimes\\win\\lib\\net7.0\\System.Management.dll"
       ],
-      "Path": "C:\\Users\\Horia\\.nuget\\packages\\system.management\\6.0.2"
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\system.management\\7.0.2"
     },
     {
       "Package": {
@@ -8255,6 +8853,19 @@
     },
     {
       "Package": {
+        "Id": "UiPath.GSuite.Activities",
+        "Version": "3.5.11"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11\\lib\\net6.0-windows7.0\\UiPath.GSuite.Activities.Api.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11\\lib\\net6.0-windows7.0\\UiPath.GSuite.Activities.Design.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11\\lib\\net6.0-windows7.0\\UiPath.GSuite.Activities.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11\\lib\\net6.0-windows7.0\\UiPath.GSuite.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\uipath.gsuite.activities\\3.5.11"
+    },
+    {
+      "Package": {
         "Id": "UiPath.ImageProcessing",
         "Version": "23.4.0"
       },
@@ -8269,8 +8880,8 @@
         "Version": "1.22.0"
       },
       "Assemblies": [
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0\\lib\\net8.0\\UiPath.IntegrationService.Activities.dll",
-        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0\\lib\\net8.0\\UiPath.IntegrationService.Activities.Runtime.dll"
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0\\lib\\net8.0\\UiPath.IntegrationService.Activities.Runtime.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0\\lib\\net8.0\\UiPath.IntegrationService.Activities.dll"
       ],
       "Path": "C:\\Users\\Horia\\.nuget\\packages\\uipath.integrationservice.activities\\1.22.0"
     },
@@ -8499,6 +9110,17 @@
         "C:\\Users\\Horia\\.nuget\\packages\\uipath.webapi.activities.runtime\\2.3.2\\lib\\net6.0-windows7.0\\UiPath.Web.dll"
       ],
       "Path": "C:\\Users\\Horia\\.nuget\\packages\\uipath.webapi.activities.runtime\\2.3.2"
+    },
+    {
+      "Package": {
+        "Id": "UiPathTeam.Gmail.Activities",
+        "Version": "2.0.0"
+      },
+      "Assemblies": [
+        "C:\\Users\\Horia\\.nuget\\packages\\uipathteam.gmail.activities\\2.0.0\\lib\\net6.0-windows7.0\\UiPathTeam.Gmail.Activities.Designer.dll",
+        "C:\\Users\\Horia\\.nuget\\packages\\uipathteam.gmail.activities\\2.0.0\\lib\\net6.0-windows7.0\\UiPathTeam.Gmail.Activities.dll"
+      ],
+      "Path": "C:\\Users\\Horia\\.nuget\\packages\\uipathteam.gmail.activities\\2.0.0"
     }
   ]
 }
