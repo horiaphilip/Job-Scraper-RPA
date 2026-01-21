@@ -379,11 +379,6 @@ DefaultTimeout = 60000    # Timeout default (milisecunde)
 MaxRetryNumber = 5        # Număr maxim reîncercări
 ```
 
-```
-
----
-
-
 
 ## 🚨 Tratarea Erorilor
 
@@ -408,9 +403,3 @@ Toate evenimentele sunt logate în:
 - Orchestrator Logs (dacă e conectat)
 - Output Panel (în Studio)
 
----
-
-
-
-
-</div>
